@@ -29,16 +29,6 @@ Backend Developer in Progress • DSA Enthusiast • Building Real-World Project
 
 ---
 
-## 🔨 Current Project
-
-### Smart City Road Network Simulator
-
-A DSA-based project that simulates city traffic and road optimization using graph algorithms.
-
-🔗 Repository: https://github.com/cdt-Nitish/Smart-City-Road-Network-Simulator
-
----
-
 ## 🌱 Currently Learning
 
 <p align="center">
